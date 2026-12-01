@@ -1,9 +1,8 @@
 This is a scratchpad for my thoughts and ideas!
 
-- confirm if method of reading in data was correct
-        - dont download, use readcsv
 - confirm whether anything else to be added/conducted for linear regression
         - should write equation, so you can explain coefficients, easy to interpret, be familiar with units
 - ask if 3d (due to 2 predictors) plot allowed, or must stick to 2d
         - 2 2d scatterplots, draw line for each (using geom smooth)
-- check whether it is normal for notes and csv file to not appear on github
+
+*** in equation, conf has negative relationship, but in visualization, upwards trend shown
