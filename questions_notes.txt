@@ -2,10 +2,3 @@ This is a scratchpad for my thoughts and ideas!
 
 - confirm whether anything else to be added/conducted for linear regression
         - should write equation, so you can explain coefficients, easy to interpret, be familiar with units
-- ask if 3d (due to 2 predictors) plot allowed, or must stick to 2d
-        - 2 2d scatterplots, draw line for each (using geom smooth)
-
-*** in equation, conf has negative relationship, but in visualization, upwards trend shown
-
-- ask about 5.3 explanation
-- also discuss rmse in 6.1
