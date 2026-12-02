@@ -8,3 +8,4 @@ This is a scratchpad for my thoughts and ideas!
 *** in equation, conf has negative relationship, but in visualization, upwards trend shown
 
 - ask about 5.3 explanation
+- also discuss rmse in 6.1
