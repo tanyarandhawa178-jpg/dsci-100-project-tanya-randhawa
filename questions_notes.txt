@@ -6,3 +6,5 @@ This is a scratchpad for my thoughts and ideas!
         - 2 2d scatterplots, draw line for each (using geom smooth)
 
 *** in equation, conf has negative relationship, but in visualization, upwards trend shown
+
+- ask about 5.3 explanation
