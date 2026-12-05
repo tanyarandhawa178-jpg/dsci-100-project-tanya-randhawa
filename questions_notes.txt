@@ -1,10 +1,1 @@
 This is a scratchpad for my thoughts and ideas!
-
-- confirm whether anything else to be added/conducted for linear regression
-        - should write equation, so you can explain coefficients, easy to interpret, be familiar with units
-
-- ask if should elaborate on assessment on model within 5.2 or discuss later
-- add explanation right after
-
-- should i also discuss missing values?
-- discuss in discussion
